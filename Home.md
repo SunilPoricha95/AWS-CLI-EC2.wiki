@@ -72,3 +72,28 @@ On this screen, you will be only prompted to download the “credentials.csv” 
 
 ![](https://miro.medium.com/max/700/0*i7Y-3A_0lL6_Dep6.png)
 
+So now we are done with the set-up of IAM user.
+
+We now need to configure the IAM User that we just created. For the first time, we need to run this command.
+
+`_aws configure_`
+
+![](https://miro.medium.com/max/700/0*4JCwS0KryEHScfXW)
+
+Now, we are done with the configuration/login part.
+
+I verified it by veiwing all the previously present instance using the command
+The name of the command.
+
+_`NAME`_
+       _`describe-instances `_
+
+![](https://miro.medium.com/max/700/1*Lv2ZTv_8QRLNCwCy9pns8Q.png)
+
+## **How can we create a new Key-Pair in our AWS account?**
+
+You can get help with any command when using the AWS Command Line Interface (AWS CLI). To do so, simply type help at the end of a command name.
+
+For example, the following command displays help for the general AWS CLI options and the available top-level commands.
+
+`_$ aws help_`
