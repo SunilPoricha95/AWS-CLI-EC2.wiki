@@ -31,3 +31,29 @@ We need to download and install it on the top of the Operating System with which
 _`aws --version`_
 
 ![](https://miro.medium.com/max/581/1*XneWjF0JqD_qdqPQpcbhbw.png)
+
+
+Now, as we can see AWS CLI is installed.
+
+![](https://miro.medium.com/max/700/1*ecAjjRgt_sYu_A4b5lNOHA.png)
+
+
+In order to access the AWS services from the CLI, we need to set-up an IAM user with appropriate permissions.
+
+Step 1. From the AWS dashboard, search for the “IAM” service as shown below, and select it.
+
+![](https://miro.medium.com/max/585/0*MXRmOPEBaNajBu4T.png)
+
+Step 2. Now, you will be seeing something like shown below, from there select the “Add user” icon under the “Users”.
+
+https://miro.medium.com/max/643/0*7xof_kyp5oN8xPWq.png
+
+Step 3. On this screen, provide the details for the IAM user:
+
+User name = xyz
+Access type = Programmatic access
+We have only checked the “Programmatic access” because we only want this user to have access to “Command Line Interface”.
+
+![](https://miro.medium.com/max/700/0*C9RDZXLxoyO45cs6.png)
+
+
